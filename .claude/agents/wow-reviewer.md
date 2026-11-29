@@ -46,6 +46,9 @@ For each changed hunk:
 8. **Tests**: a new Blizzard call without its stub in `tests/harness.lua`; a behaviour change
    without a test; a game fact asserted that no capture or replay backs.
 9. **Player-facing**: strings outside the locale table, settings bypassing the config module.
+10. **Changelog / README** (`.claude/rules/wow-addon.md`): a change a player can notice without its
+    `[Unreleased]` line, or a line written for developers (files, functions, internals, tests);
+    another addon named; a README not following the feature.
 
 ## 4. Severity
 
