@@ -4,11 +4,12 @@ All notable changes to TransmogSituations will be documented in this file.
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-11-29
+
 ### Changed
 
-- Errors are no longer swallowed: a failing game call or trigger now shows up in BugSack with its
-  stack instead of being hidden (a trigger used to read "resolver error"). Events this client
-  does not know are skipped by checking them first, not by catching the error.
+- **Errors**: a failing game call or situation trigger now shows as a Lua error with its stack
+  instead of being hidden (a trigger used to read "resolver error").
 
 ## [0.2.0] - 2026-10-30
 
