@@ -16,32 +16,29 @@ Targets **WoW Forever** and stays compatible with **live Retail**.
   command that checks the outfit Blizzard actually applied is one of them (Blizzard picks among
   eligible outfits at random).
 
-## Slash commands
+## Commands
 
-`/ts` and `/transmogsituations` are equivalent.
-
-| Command | Purpose |
+| Command | What it does |
 | --- | --- |
 | `/ts` | Current value of every situation trigger |
 | `/ts panel` | Toggle the standalone panel |
-| `/ts eligible` | Outfits matching the current situation (experimental) |
-| `/ts verify` | Check that the outfit Blizzard applied is one of the eligible ones |
-| `/ts scan` | Record every outfit's situations; transmog window must be open |
+| `/ts eligible` | Outfits matching the current situation |
+| `/ts verify` | Check the outfit Blizzard applied is one of the eligible ones |
+| `/ts scan` | Record every outfit's situations (transmog window must be open) |
 | `/ts list` | Trigger options for the viewed outfit, with the live value marked |
-| `/ts dump` | Raw option ids and player state, for diagnosing mismatches |
+| `/ts dump` | Raw option IDs and player state, for diagnosing mismatches |
 | `/ts debug` | Toggle extra output |
-| `/ts help` | Command list |
+| `/ts help` | This message |
 
-## How eligibility works
-
-The game has no way to ask which situations an outfit is bound to, so TransmogSituations records
-each outfit's assignments whenever you view it on the Situations tab. Until an outfit has been
-viewed, `/ts eligible` lists it as "never viewed" rather than guessing. `/ts scan` records every
-outfit in one go: open the transmog window first, and apply or undo any pending changes (the scan
-refuses to run over them, because switching outfits would discard them).
+`/transmogsituations` works the same as `/ts`. `/ts eligible` and `/ts verify` are experimental.
 
 ## Known limitations
 
+- **Outfits must be viewed once**: the game has no way to ask which situations an outfit is bound
+  to, so TransmogSituations records them whenever you view the outfit on the Situations tab.
+  Until then, `/ts eligible` lists it as "never viewed" rather than guessing. `/ts scan` records
+  every outfit in one go: open the transmog window first, and apply or undo any pending changes
+  (the scan refuses to run over them, because switching outfits would discard them).
 - **Weather on Retail** shows `n/a`: Retail has no API to read the current weather. An outfit bound
   to a specific weather can still be applied by Blizzard there, but TransmogSituations cannot match it.
 - **Time of Day** band boundaries are an estimate and are marked `*` in `/ts`.
@@ -49,3 +46,7 @@ refuses to run over them, because switching outfits would discard them).
   last applied, the value is shown with `~` as an approximation.
 - Eligibility is a reconstruction of Blizzard's rules. `/ts verify` says whether it agrees with the
   outfit Blizzard applied; a disagreement is worth reporting with a `/ts dump`.
+
+## License
+
+MIT
