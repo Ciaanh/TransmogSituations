@@ -7,6 +7,7 @@
 ## X-Website: https://github.com/Ciaanh/TransmogSituations
 ## X-License: MIT
 ## X-Curse-Project-ID: 1711133
+## X-Wago-ID: jK8W2r6y
 
 core\Util.lua
 core\Capabilities.lua
