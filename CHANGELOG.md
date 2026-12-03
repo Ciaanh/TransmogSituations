@@ -4,6 +4,12 @@ All notable changes to TransmogSituations will be documented in this file.
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-03
+
+### Changed
+
+- **Retail 12.1.7**: the addon targets the new Retail patch (Interface 120107), so the game no longer lists it as out of date.
+
 ## [0.2.1] - 2026-11-29
 
 ### Changed

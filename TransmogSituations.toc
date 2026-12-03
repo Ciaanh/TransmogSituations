@@ -1,8 +1,8 @@
-## Interface: 120105, 16001
+## Interface: 120107, 16001
 ## Title: TransmogSituations
 ## Notes: Tracks transmog situation criteria
 ## Author: Ciaanh
-## Version: 0.2.1
+## Version: 0.2.2
 ## SavedVariables: TransmogSituationsDB
 ## X-Website: https://github.com/Ciaanh/TransmogSituations
 ## X-License: MIT
